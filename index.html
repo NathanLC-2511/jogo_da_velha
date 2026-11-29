@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Velha</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Jogo da Velha</h1>
+
+    <div class="instrucoes">
+      <p>Clique em uma casa do tabuleiro para jogar. O jogador <strong>X</strong> sempre começa. Os jogadores se alternam entre <strong>X</strong> e <strong>O</strong>. Vence quem completar uma linha, coluna ou diagonal primeiro. Se todas as casas forem preenchidas sem vencedor, o jogo termina em empate.</p>
+    </div>
+
+    <p class="status" id="status">Vez do jogador: X</p>
+
+    <div class="tabuleiro" id="tabuleiro">
+      <div class="casa" data-indice="0"></div>
+      <div class="casa" data-indice="1"></div>
+      <div class="casa" data-indice="2"></div>
+      <div class="casa" data-indice="3"></div>
+      <div class="casa" data-indice="4"></div>
+      <div class="casa" data-indice="5"></div>
+      <div class="casa" data-indice="6"></div>
+      <div class="casa" data-indice="7"></div>
+      <div class="casa" data-indice="8"></div>
+    </div>
+
+    <button class="botao-reiniciar" id="botao-reiniciar">Reiniciar Jogo</button>
+  </div>
+
+  <script src="js/jogo.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+/* === Reset e base === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === Container principal === */
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 2.4rem;
+  color: #e94560;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+}
+
+/* === Instruções === */
+.instrucoes {
+  background-color: #16213e;
+  border-left: 4px solid #e94560;
+  padding: 14px 20px;
+  margin-bottom: 24px;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 4px;
+  text-align: left;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #b0b0c0;
+}
+
+.instrucoes strong {
+  color: #e94560;
+}
+
+/* === Status do jogo === */
+.status {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #0f3460;
+  background-color: #e94560;
+  display: inline-block;
+  padding: 8px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* === Tabuleiro === */
+.tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-template-rows: repeat(3, 120px);
+  gap: 6px;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.casa {
+  background-color: #16213e;
+  border: 2px solid #0f3460;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  color: #e0e0e0;
+}
+
+.casa:hover {
+  background-color: #1a2a4a;
+  transform: scale(1.04);
+}
+
+.casa.x {
+  color: #e94560;
+}
+
+.casa.o {
+  color: #53d8fb;
+}
+
+.casa.ocupada {
+  cursor: default;
+}
+
+.casa.ocupada:hover {
+  transform: none;
+  background-color: #16213e;
+}
+
+/* === Botão reiniciar === */
+.botao-reiniciar {
+  font-size: 1.1rem;
+  padding: 12px 32px;
+  background-color: #e94560;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.botao-reiniciar:hover {
+  background-color: #c73652;
+  transform: scale(1.04);
+}
+
+.botao-reiniciar:active {
+  transform: scale(0.97);
+}
