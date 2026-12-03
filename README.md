@@ -5,7 +5,6 @@ Um jogo da velha clássico desenvolvido com HTML, CSS e JavaScript puro (sem bib
 ## Link do jogo publicado
 
 - **GitHub Pages:** https://nathanlc-2511.github.io/jogo_da_velha/
-- **Repositório:** https://github.com/NathanLC-2511/jogo_da_velha
 
 ## Como jogar
 
