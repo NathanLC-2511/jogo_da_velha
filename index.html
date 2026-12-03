@@ -7,29 +7,47 @@
   <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-  <div class="container">
+  <main class="container">
     <h1>Jogo da Velha</h1>
 
-    <div class="instrucoes">
-      <p>Clique em uma casa do tabuleiro para jogar. O jogador <strong>X</strong> sempre começa. Os jogadores se alternam entre <strong>X</strong> e <strong>O</strong>. Vence quem completar uma linha, coluna ou diagonal primeiro. Se todas as casas forem preenchidas sem vencedor, o jogo termina em empate.</p>
+    <section class="instrucoes" aria-label="Instruções do jogo">
+      <p>Clique em uma casa do tabuleiro (ou pressione as teclas <strong>1 a 9</strong>) para jogar. O jogador <strong>X</strong> sempre começa e os jogadores se alternam entre <strong>X</strong> e <strong>O</strong>. Vence quem completar uma linha, coluna ou diagonal primeiro. Pressione <strong>R</strong> ou clique em <strong>Nova Partida</strong> para jogar novamente.</p>
+    </section>
+
+    <section class="placar" aria-label="Placar da sessão">
+      <div class="placar-item placar-x">
+        <span class="placar-rotulo">Jogador X</span>
+        <span class="placar-valor" id="placar-x">0</span>
+      </div>
+      <div class="placar-item placar-empate">
+        <span class="placar-rotulo">Empates</span>
+        <span class="placar-valor" id="placar-empates">0</span>
+      </div>
+      <div class="placar-item placar-o">
+        <span class="placar-rotulo">Jogador O</span>
+        <span class="placar-valor" id="placar-o">0</span>
+      </div>
+    </section>
+
+    <p class="status" id="status" aria-live="polite">Vez do jogador: X</p>
+
+    <div class="tabuleiro" id="tabuleiro" role="grid" aria-label="Tabuleiro do Jogo da Velha">
+      <button type="button" class="casa" data-indice="0" aria-label="Casa 1"></button>
+      <button type="button" class="casa" data-indice="1" aria-label="Casa 2"></button>
+      <button type="button" class="casa" data-indice="2" aria-label="Casa 3"></button>
+      <button type="button" class="casa" data-indice="3" aria-label="Casa 4"></button>
+      <button type="button" class="casa" data-indice="4" aria-label="Casa 5"></button>
+      <button type="button" class="casa" data-indice="5" aria-label="Casa 6"></button>
+      <button type="button" class="casa" data-indice="6" aria-label="Casa 7"></button>
+      <button type="button" class="casa" data-indice="7" aria-label="Casa 8"></button>
+      <button type="button" class="casa" data-indice="8" aria-label="Casa 9"></button>
     </div>
 
-    <p class="status" id="status">Vez do jogador: X</p>
-
-    <div class="tabuleiro" id="tabuleiro">
-      <div class="casa" data-indice="0"></div>
-      <div class="casa" data-indice="1"></div>
-      <div class="casa" data-indice="2"></div>
-      <div class="casa" data-indice="3"></div>
-      <div class="casa" data-indice="4"></div>
-      <div class="casa" data-indice="5"></div>
-      <div class="casa" data-indice="6"></div>
-      <div class="casa" data-indice="7"></div>
-      <div class="casa" data-indice="8"></div>
+    <div class="acoes">
+      <button type="button" class="botao-reiniciar" id="botao-reiniciar">Nova Partida</button>
+      <button type="button" class="botao-zerar" id="botao-zerar">Zerar Placar</button>
     </div>
-
-    <button class="botao-reiniciar" id="botao-reiniciar">Reiniciar Jogo</button>
-  </div>
+  </main>
 
   <script src="js/jogo.js"></script>
 </body>
